@@ -1,0 +1,144 @@
+# Visual Studio / Rider / VS Code
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build outputs
+**/bin/
+**/obj/
+**/publish/
+artifacts/
+out/
+
+# NuGet
+*.nupkg
+# The packages folder can be used by older projects
+packages/
+.nuget/packages/
+project.lock.json
+project.assets.json
+
+# Rider
+.idea/
+*.sln.iml
+
+# Visual Studio Code
+.history/
+.vscode/
+
+# ASP.NET / Azure
+appsettings*.Local.json
+appsettings*.Secrets.json
+local.settings.json
+secrets.json
+# User secrets are stored outside repo by dotnet user-secrets, but ignore any stray files:
+**/secrets.json
+
+# Logs, diagnostics, and profiling
+*.log
+*.trace
+*.dmp
+TestResults/
+coverage/
+coverage*.xml
+*.coverprofile
+*.lcov
+.vs TestResults/
+
+# Publish / deployment
+*.deploy.json
+*.Publish.xml
+*.publishsettings
+publish/
+
+# Database files
+*.mdf
+*.ldf
+*.sqlite
+*.db
+*.db-shm
+*.db-wal
+
+# Rider / ReSharper
+_ReSharper*/
+*.DotSettings.user
+*.ncrunch*
+*ncrunchsolution.*
+*.sln.DotSettings
+
+# TeamCity, build agent, and CI artifacts
+.build/
+*.cache
+*.buildlog
+*.log
+
+# Docker
+docker-compose.override.yml
+docker-compose.*.yml
+**/Dockerfile.*
+**/docker-compose.*
+**/docker-desktop/
+
+# Node / web front-end (if repo contains front-end)
+node_modules/
+npm-debug.log*
+yarn-error.log
+.pnpm-store/
+.pnp.*
+dist/
+wwwroot/dist/
+
+# Certificates and keys
+*.pfx
+*.p12
+*.key
+*.pem
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor temp files
+*~
+*.swp
+*.swo
+
+# Binary / generated files
+*.exe
+*.dll
+*.so
+*.dylib
+*.class
+*.pyc
+*.pdb
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Git LFS placeholder (if you use LFS)
+# *.psd filter=lfs diff=lfs merge=lfs -text
+
+# Rider caches (per-user)
+.idea/
+.idea_modules/
+.idea/**/workspace.xml
+
+# Optional: Visual Studio Code workspace settings (if you don't want to share)
+*.code-workspace
+
+# Local environment files
+.env
+.env.*
+.envrc
+
+# Sensitive or local-only config (add project-specific files here)
+# Example: ignore local API keys, local db connection files, etc.
+# /src/YourProject/local.settings.json

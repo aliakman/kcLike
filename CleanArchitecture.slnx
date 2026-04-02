@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CleanArchitecture.Application/CleanArchitecture.Application.csproj" Id="f7f53706-fdc5-47fb-9d2e-04cc7beeb0f2" />
+  <Project Path="CleanArchitecture.Domain/CleanArchitecture.Domain.csproj" />
+  <Project Path="CleanArchitecture.Infrastructure/CleanArchitecture.Infrastructure.csproj" Id="e5c6d99a-49dc-4aa9-941b-14566dbb3270" />
+  <Project Path="CleanArchitecture.WebApi/CleanArchitecture.WebApi.csproj" Id="602c32f6-896a-4e00-aa5c-87657d870ab8" />
+</Solution>
